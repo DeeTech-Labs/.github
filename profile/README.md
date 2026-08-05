@@ -36,7 +36,7 @@
 - Face SDK для community-тем
 - Boot splash, локализация RU/EN
 
-**Технологии:** C++17, ESP-IDF, ESP32-C3, LovyanGFX, ST7789 240×320 · лицензия Apache 2.0
+**Технологии:** C++17, ESP-IDF, ESP32-C3, LovyanGFX, ST7789 240×320
 
 ## 🛠 Технологии
 
@@ -45,7 +45,6 @@
 - **Сборка:** CMake, Ninja, MSVC 2022 / ESP-IDF toolchain
 - **Цели:** Desktop, ESP32-C3
 - **CI/CD:** GitHub Actions
-- **Лицензии:** MIT, Apache 2.0
 
 ## 💡 Философия
 
@@ -60,10 +59,6 @@
 - Сообщайте об ошибках через Issues
 - Предлагайте улучшения
 - Отправляйте Pull Request'ы
-
-## 📄 Лицензия
-
-Проекты распространяются под **MIT** или **Apache 2.0** — см. `LICENSE` конкретного репозитория.
 
 ---
 
