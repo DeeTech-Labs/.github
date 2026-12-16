@@ -1,12 +1,20 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/deetech-hero.ru.svg" width="1000" alt="DeeTech Labs: инструменты для дисплеев и устройств">
+  <img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/deetech-hero.ru.svg" width="1120" alt="DeeTech Labs. Техническая иллюстрация концепта настольных часов Spark">
 </p>
 
 <p align="center">
-  <a href="https://flint.deetech.ru/"><strong>Открыть сайт FlinT</strong></a> ·
+  <a href="https://flint.deetech.ru/"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/badge-site.svg" height="35" alt="Сайт FlinT"></a>
+  <a href="https://flint.deetech.ru/spark.html"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/badge-spark.svg" height="35" alt="Устройство FlinT Spark"></a>
+  <a href="https://github.com/DeeTech-Labs/Flint-Flare"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/badge-flare.svg" height="35" alt="Репозиторий Flint Flare"></a>
+  <a href="https://github.com/DeeTech-Labs/PixelStudio/releases"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/badge-releases.svg" height="35" alt="Выпуски PixelStudio"></a>
+</p>
+
+<p align="center">
   <a href="#pixelstudio">PixelStudio</a> ·
   <a href="https://github.com/DeeTech-Labs/.github/blob/main/docs/en/README.md">English</a>
 </p>
+
+# DeeTech Labs
 
 DeeTech Labs делает устройства FlinT и инструменты для работы с небольшими дисплеями: от подготовки графики до запуска приложений на устройстве.
 
@@ -14,12 +22,20 @@ DeeTech Labs делает устройства FlinT и инструменты �
 
 Первые настольные часы семейства FlinT: ESP32-S3, цветной экран ST7789 и сменные циферблаты. Spark работает под управлением FlinT OS. Приложения, оформление и языки устанавливаются пакетами Ignite без пересборки прошивки.
 
-| Часть экосистемы | За что отвечает |
-| --- | --- |
-| [FlinT OS](https://github.com/DeeTech-Labs/FlinT-OS) | Ведёт время, управляет экраном и запускает пакеты Ignite на устройстве. |
-| [Flint Flare](https://github.com/DeeTech-Labs/Flint-Flare) | Подключается по USB или Bluetooth LE, синхронизирует время, управляет пакетами и разрешениями. |
-| [Flint IgniteSDK](https://github.com/DeeTech-Labs/Flint-IgniteSDK) | Собирает и проверяет пакеты `.ignit`. Общая среда исполнения используется в прошивке и в предпросмотре Flare. |
-| [FlinT Web](https://github.com/DeeTech-Labs/FlinT-Web) | Обзор продуктов, демонстрация Spark в браузере и журналы изменений. |
+<p align="center">
+  <a href="https://github.com/DeeTech-Labs/FlinT-OS"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/card-os.svg" width="396" alt="FlinT OS"></a>
+  <a href="https://github.com/DeeTech-Labs/Flint-Flare"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/card-flare.svg" width="396" alt="Flint Flare"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DeeTech-Labs/Flint-IgniteSDK"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/card-ignite.svg" width="396" alt="Flint IgniteSDK"></a>
+  <a href="https://github.com/DeeTech-Labs/FlinT-Web"><img src="https://raw.githubusercontent.com/DeeTech-Labs/.github/main/profile/assets/card-web.svg" width="396" alt="FlinT Web"></a>
+</p>
+
+- [FlinT OS](https://github.com/DeeTech-Labs/FlinT-OS) ведёт время, управляет экраном и запускает пакеты Ignite.
+- [Flint Flare](https://github.com/DeeTech-Labs/Flint-Flare) подключается к устройству, синхронизирует время и управляет пакетами и разрешениями.
+- [Flint IgniteSDK](https://github.com/DeeTech-Labs/Flint-IgniteSDK) собирает пакеты и даёт общую среду исполнения для прошивки и Flare Preview.
+- [FlinT Web](https://github.com/DeeTech-Labs/FlinT-Web) знакомит с продуктами и публикует журналы изменений.
 
 **Хочу попробовать.** [Посмотреть Spark](https://flint.deetech.ru/spark.html), [настроить подключение во Flare](https://github.com/DeeTech-Labs/Flint-Flare/blob/main/docs/ru/USER-GUIDE.md) или запустить [симулятор без платы](https://flint.deetech.ru/flare.html#simulator).
 
